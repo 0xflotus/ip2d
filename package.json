@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-plugin-de-morgan": "2.3.0",
     "eslint-plugin-hex-under": "1.13.6",
     "oxfmt": "0.80.0",
