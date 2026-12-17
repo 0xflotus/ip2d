@@ -23,7 +23,7 @@
     "@eslint/js": "10.0.1",
     "eslint": "10.17.0",
     "eslint-plugin-de-morgan": "2.3.0",
-    "eslint-plugin-hex-under": "1.14.1",
+    "eslint-plugin-hex-under": "1.14.2",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
     "tap": "21.8.2",
