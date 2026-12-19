@@ -2,6 +2,7 @@
 
 import js from "@eslint/js";
 import plugin from "eslint-plugin-hex-under";
+import packageJson from "eslint-plugin-package-json";
 import { defineConfig } from "eslint/config";
 
 export default defineConfig([
@@ -39,5 +40,9 @@ export default defineConfig([
         },
       ],
     },
+  },
+  {
+    extends: [packageJson.configs.recommended],
+    files: ["package.json"],
   },
 ]);
