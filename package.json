@@ -31,7 +31,7 @@
     "eslint-plugin-de-morgan": "2.3.0",
     "eslint-plugin-hex-under": "1.15.0",
     "eslint-plugin-package-json": "1.15.1",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "tap": "21.8.2",
     "terser": "5.51.4"
